@@ -28,7 +28,7 @@ ignore = "0.4.22"
 # time zones, so jiff's default features -- which bundle a copy of the tz
 # database and add platform-specific system-time-zone detection -- are all dead
 # weight here. Do not restore the defaults without a reason to.
-jiff = { version = "0.2.35", default-features = false, features = ["std"] }
+jiff = { version = "1.1.1", default-features = false, features = ["std"] }
 miette = { version = "7.2.0", features = ["fancy"] }
 ra_ap_syntax = "0.0.352"
 regex = "1.10.4"
